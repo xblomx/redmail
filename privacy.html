@@ -3,34 +3,65 @@
 <title>Redmail X privacy policy</title><meta name="description" content="How Redmail X handles your data.">
 <link rel="stylesheet" href="style.css"></head>
 <body><main>
-<header><div class="mark">R</div><div class="name">Redmail X</div></header>
+<header><a class="home" href="./"><div class="mark">R</div><div class="name">Redmail X</div></a></header>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated 15 November 2026</p>
-<p>Redmail X is an email app for Android. This policy explains what the app does with your data. In short: your mail stays between your phone and your mail provider.</p>
+<p class="muted">Last updated 18 November 2026</p>
+<p>Redmail X is an email app for Android, with Redmail X Desktop for Linux, macOS and Windows. It is made by N2IT ApS, Copenhagen, Denmark (“we”). This policy explains what the apps do with your data, where it goes and why.</p>
+<p><strong>In short:</strong> your mail is fetched straight from your mail provider to your device and stored there. A few features send small pieces of data to our own server, and AI features send the email you ask about to the AI service you use. Each is described below. We do not sell data, show ads or use tracking or analytics.</p>
 
-<h2>What the app collects</h2>
-<p>Redmail X does not collect, sell or share personal data. There is no Redmail server that receives your mail, contacts or account details, and the app contains no advertising, analytics or tracking code.</p>
-
-<h2>What is stored on your phone</h2>
+<h2 id="device">What is stored on your device</h2>
 <ul>
-<li>Your account settings (server names, your address and display name).</li>
-<li>Copies of your messages, folders and attachments, so you can read them offline.</li>
-<li>Sign-in details: an app password you type in, or the address of the Google or Microsoft account you signed in with. These are encrypted with a key held by Android’s keystore on your phone.</li>
+<li>Your account settings: server names, your address and display name.</li>
+<li>Copies of your messages, folders, attachments, contacts and calendar events, so you can use them offline.</li>
+<li>Sign-in details: an app password you type in, or the sign-in tokens from Google or Microsoft. They are encrypted with a key held by your device (Android’s keystore, or the operating system’s key store on a computer). The mail database itself is encrypted on the device.</li>
+<li>Your settings, rules, templates, notes and encryption keys (PGP and S/MIME).</li>
 </ul>
-<p>All of this stays on your device. Removing an account in the app, or uninstalling the app, deletes it.</p>
+<p>Removing an account in the app deletes its data from the device. Uninstalling the app deletes everything.</p>
 
-<h2>Google user data</h2>
-<p>If you choose “Sign in with Google”, Google’s own sign-in on your phone asks you to allow Redmail X to:</p>
+<h2 id="google">Google user data</h2>
+<p>If you choose “Sign in with Google”, Google’s own sign-in asks you to allow Redmail X to use your Google account. The mail permission is asked for when you sign in. Each of the other permissions is asked for only when you switch on the feature that needs it.</p>
+<table>
+<tr><th>Permission</th><th>What Redmail X uses it for</th></tr>
+<tr><td><strong>Read, compose, send and permanently delete all your email from Gmail</strong><br><code>https://mail.google.com/</code></td><td>Connecting to Gmail over IMAP and SMTP, the only access Gmail’s IMAP and SMTP accept. You read, search, send, move, archive, label and delete your own mail in the app.</td></tr>
+<tr><td><strong>See your primary email address</strong><br><code>email</code></td><td>Checking that the account you picked in Google’s sign-in is the one you are setting up.</td></tr>
+<tr><td><strong>See, edit, share and permanently delete your calendars</strong><br><code>…/auth/calendar</code></td><td>The in-app calendar: showing your Google calendars, adding and changing events, and answering invitations you receive by email.</td></tr>
+<tr><td><strong>See and download your contacts</strong> and <strong>other contacts</strong><br><code>…/auth/contacts.readonly</code>, <code>…/auth/contacts.other.readonly</code></td><td>Suggesting addresses while you write, and showing names for people who email you. Read only.</td></tr>
+<tr><td><strong>Create, edit, organise and delete your tasks</strong><br><code>…/auth/tasks</code></td><td>“Make a task” on an email, which adds it to Google Tasks with a link back to the email.</td></tr>
+<tr><td><strong>Manage your basic mail settings</strong><br><code>…/auth/gmail.settings.basic</code></td><td>The Away screen: reading and setting Gmail’s vacation responder.</td></tr>
+<tr><td><strong>Files you use with this app in Google Drive</strong><br><code>…/auth/drive.file</code></td><td>Uploading a large attachment you choose to your Drive and putting a share link in the email. The app can only see files it created.</td></tr>
+</table>
+<p>Google data is used only to provide these features to you, inside the app. It is not sold, not used for advertising, not used to decide credit or insurance, and not used to train or improve AI or machine-learning models, neither ours nor anyone else’s. No person at N2IT reads your Google data, except when you send it to us yourself (for example by forwarding an email to us), or when the law requires it.</p>
+<p>Redmail X’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>You can withdraw the access at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>, or by removing the account in the app.</p>
+
+<h2 id="leaves">When data leaves your device</h2>
+<p>Apart from your mail provider, data leaves your device only in these cases.</p>
+
+<h3>Our server (hugin.n2it.dk)</h3>
+<p>Our message and account server is used only if you have an n2it account, or your copy of the app was set up with one for you. It runs in the EU and is reached over HTTPS.</p>
 <ul>
-<li><strong>Read, compose, send and permanently delete email in Gmail</strong> (<code>https://mail.google.com/</code>). The app uses this only to connect to Gmail over IMAP and SMTP, so you can read, search, send, move, archive and delete your own mail inside the app.</li>
-<li><strong>See your email address</strong> (<code>email</code>). The app uses this to check that you picked the Gmail account you are setting up.</li>
+<li><strong>Sign-in codes.</strong> When an email with a one-time sign-in code arrives, the app can send the code, the sender and the subject to your own n2it inbox, so it shows on your other devices and your watch. You can turn this off in Settings → Notifications &amp; sounds.</li>
+<li><strong>Account problems.</strong> If an account stops working (for example a rejected sign-in), the app sends the account’s address and the error message to your n2it inbox, and sends a new message when it works again. You can turn this off in the same place.</li>
+<li><strong>Crash reports.</strong> If the app crashes or freezes, it sends the app version, device model, system version and the technical error report. It is made not to include the content of your email. It is sent without asking, so we can fix faults.</li>
+<li><strong>Sync between your devices</strong> (only when you are signed in to your n2it account): your choices about senders (accepted, which tab, unsubscribed), and a backup of your settings, rules, templates, notes and encryption keys. The backup is encrypted before it leaves the device. It can include the address, subject and Message-ID of conversations you muted or wrote notes on, but never the text of your email. Google sign-in tokens are never synced.</li>
+<li><strong>Pairing a computer.</strong> When you pair Redmail X Desktop with your phone over the internet, the setup is encrypted end to end for that computer. Our server only passes it on and cannot read it.</li>
 </ul>
-<p>Google’s access token is kept in memory on your phone and is used only to log in to Gmail. Your Gmail data is not sent to Redmail, is not stored on any server other than Google’s, is not shared with or sold to anyone, is not used for advertising, and is not used to train AI or machine-learning models. No person reads your mail.</p>
-<p>Redmail X’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<p>You can withdraw the access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, or by removing the account in the app.</p>
+<p>Data on our server is kept only as long as the feature needs it. You can delete messages in your n2it inbox yourself, and you can ask us at any time to delete everything we hold about you.</p>
 
-<h2>Features you switch on yourself</h2>
-<p>Some optional features send data where you tell them to, for example forwarding a notification to a webhook or push service you set up, or a crash report to an address you choose. They are off until you turn them on, and they only send to the destination you enter.</p>
+<h3>AI features</h3>
+<p>Summaries, “Sort with AI”, “Catch me up” and AI-written replies are optional. When you use one, the app sends the sender, recipients, date, subject and text of the emails involved to the AI service set in Settings → AI: N2IT’s own AI server (ai.n2it.dk, run by us on our own hardware), a server you set up yourself, or Anthropic’s Claude with your own API key. The AI service only produces the answer you asked for. Our AI server does not store your email after the answer and does not use it for training. A third-party AI service you choose yourself follows its own terms. Background AI (for example “Waiting on you” and smart search) is off unless you turn it on.</p>
+
+<h3>Things you set up yourself</h3>
+<ul>
+<li><strong>Connections</strong> you add (a webhook, Slack, Todoist, Notion, Trello, Jira or a push service) receive the fields you choose for new email, which can include the text. Nothing is sent until you add one.</li>
+<li><strong>Report phishing</strong> sends the email you mark, after asking you, from your own address to the Anti-Phishing Working Group (reportphishing@apwg.org), and also to Microsoft for Microsoft accounts.</li>
+</ul>
+
+<h3>Updates</h3>
+<p>Copies installed from our website check apps.n2it.dk for new versions. The check sends no personal data beyond what any web request does (your IP address).</p>
+
+<h2 id="rights">Your rights</h2>
+<p>Under the GDPR you can ask to see, correct, export or delete the data we hold about you on our server, and you can complain to the Danish Data Protection Agency (Datatilsynet). Most data never reaches us; it is on your device, and you delete it by removing the account or the app.</p>
 
 <h2>Children</h2>
 <p>Redmail X is not aimed at children under 13.</p>
@@ -40,5 +71,5 @@
 
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="https://github.com/xblomx/redmail/issues">open an issue on GitHub</a>.</p>
-<nav><a href="index.html">Redmail X</a></nav>
+<nav><a href="./">Redmail X</a></nav>
 </main></body></html>
